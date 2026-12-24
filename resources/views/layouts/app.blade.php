@@ -28,10 +28,10 @@
             @endisset
 
             <!-- Page Content -->
-            <main>
-           {{ $slot ?? '' }}
-            @yield('content')
-            </main>
+           <main>
+    {{ $slot ?? '' }}
+    @yield('content')
+</main>
         </div>
     </body>
 </html>
